@@ -1,6 +1,9 @@
 # Skills reference (not part of the website)
 .skills/
 
+# Claude Code local settings
+.claude/
+
 # OS files
 .DS_Store
 Thumbs.db
